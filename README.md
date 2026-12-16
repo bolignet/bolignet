@@ -1,16 +1,41 @@
-## Hi there 👋
+# Bolignet — Luxury Yacht Sales
 
-<!--
-**bolignet/bolignet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Us
 
-Here are some ideas to get you started:
+Bolignet is a yacht sales and marine lifestyle brand focused on luxury vessels, recreational boating, contemporary design, and comfort.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Our vision is to present exceptional possibilities for individuals passionate about the nautical lifestyle.
+
+## Yacht Categories
+
+- Luxury Motor Yachts
+- Sailing Yachts
+- Sport Yachts
+- Catamarans
+- Superyachts
+- Recreational Boats
+
+## Our Mission
+
+To present yacht and marine lifestyle options that reflect elegance, functionality, and individual preferences.
+
+## Our Values
+
+- Quality and attention to detail
+- Professionalism
+- Transparency
+- Innovation
+- Customer satisfaction
+- Elegance and comfort
+
+## Website
+
+https://bolignet.github.io
+
+## About This Repository
+
+This repository contains the website project for Bolignet, developed to showcase its brand identity and yacht collection.
+
+---
+
+© 2026 Bolignet. All rights reserved.
