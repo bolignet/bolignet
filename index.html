@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0c233c">
+<meta name="description" content="Bolignet is a yacht sales and marine lifestyle concept featuring luxury motor yachts, sailing yachts, sport yachts, catamarans and recreational boats.">
+<title>Bolignet — Luxury Yacht Sales</title>
+<link rel="icon" href="assets/favicon.png" type="image/png"><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+<div class="wrap header-inner"><a class="brand" href="./" aria-label="Bolignet home"><span class="brand-symbol" aria-hidden="true"></span><span>BOLIGNET<small>YACHTS &amp; MARINE LIFESTYLE</small></span></a>
+<nav id="nav" aria-label="Main navigation"><a href="#fleet">Yachts</a><a href="#planner">Vessel planner</a><a href="#about">About</a></nav>
+<a href="#planner" class="header-cta">Plan your yacht <span aria-hidden="true">↗</span></a>
+<button type="button" id="menu" class="menu" aria-expanded="false" aria-controls="nav">Menu <span aria-hidden="true">+</span></button></div>
+</header>
+<main id="main">
+<section class="hero"><img class="hero-image" src="assets/hero.webp" width="1680" height="1120" alt="Elegant white yacht at anchor in a deep blue coastal bay" fetchpriority="high"><div class="shade"></div><div class="wrap hero-inner"><div class="hero-copy"><p class="eyebrow">LUXURY YACHT SALES</p><h1>Life beyond<br>the <em>shore.</em></h1><p>Discover the possibilities of life on the water through elegant vessels, distinctive design and a refined nautical perspective.</p><a class="button gold" href="#fleet">Explore yachts <span aria-hidden="true">↗</span></a></div></div></section>
+<section id="fleet" class="wrap fleet">
+<div class="section-head"><div><p class="eyebrow">THE YACHT COLLECTION</p><h2>Find your <em>horizon.</em></h2></div><p>Explore six vessel categories, from the quiet rhythm of sailing to the grand scale of superyachts.</p></div>
+<div class="catalog-bar"><div class="filters" role="group" aria-label="Filter vessel categories">
+<button type="button" class="filter active" data-filter="all" aria-pressed="true">All vessels</button>
+<button type="button" class="filter" data-filter="motor" aria-pressed="false">Motor</button>
+<button type="button" class="filter" data-filter="sailing" aria-pressed="false">Sailing</button>
+<button type="button" class="filter" data-filter="sport" aria-pressed="false">Sport</button>
+<button type="button" class="filter" data-filter="catamaran" aria-pressed="false">Catamarans</button>
+<button type="button" class="filter" data-filter="super" aria-pressed="false">Superyachts</button>
+<button type="button" class="filter" data-filter="recreation" aria-pressed="false">Day boats</button></div><label class="search"><span aria-hidden="true">⌕</span><input type="search" id="search" placeholder="Search vessels" aria-label="Search vessel categories"></label></div>
+<div id="results" class="results" aria-live="polite">6 vessel categories</div>
+<div class="catalog">
+<article class="vessel featured" data-key="motor" data-search="luxury motor yacht engine powered yacht cruising">
+<div class="photo"><img src="assets/motor.webp" alt="Midnight-blue luxury motor yacht cruising calm water" width="960" height="640" loading="lazy"></div><div class="vessel-info"><p class="vessel-type">Motor-powered cruising</p><h3>Luxury motor yachts</h3><p>Explore distinctive living spaces, contemporary styling and the possibilities of powered cruising.</p><button type="button" class="detail" data-detail="motor">Explore category <span aria-hidden="true">↗</span></button></div>
+</article>
+<article class="vessel featured" data-key="sailing" data-search="sailing yacht sail wind monohull">
+<div class="photo"><img src="assets/sailing.webp" alt="Elegant sailing yacht on deep blue open water beneath white sails" width="960" height="640" loading="lazy"></div><div class="vessel-info"><p class="vessel-type">The sailing experience</p><h3>Sailing yachts</h3><p>Discover a different rhythm of life on the water, shaped by the wind and the art of sailing.</p><button type="button" class="detail" data-detail="sailing">Explore category <span aria-hidden="true">↗</span></button></div>
+</article>
+<article class="vessel" data-key="sport" data-search="sport yacht motor performance sport cruiser">
+<div class="photo"><img src="assets/sport.webp" alt="Streamlined sport yacht cruising turquoise coastal waters" width="960" height="640" loading="lazy"></div><div class="vessel-info"><p class="vessel-type">Performance-inspired design</p><h3>Sport yachts</h3><p>Dynamic styling and modern cruising spaces.</p><button type="button" class="detail" data-detail="sport">Explore category <span aria-hidden="true">↗</span></button></div>
+</article>
+<article class="vessel" data-key="catamaran" data-search="catamaran twin hull multihull sail motor open deck">
+<div class="photo"><img src="assets/catamaran.webp" alt="White twin-hull catamaran in a clear blue bay" width="960" height="640" loading="lazy"></div><div class="vessel-info"><p class="vessel-type">Twin-hull sailing and cruising</p><h3>Catamarans</h3><p>Distinctive layouts, open deck spaces and coastal possibilities.</p><button type="button" class="detail" data-detail="catamaran">Explore category <span aria-hidden="true">↗</span></button></div>
+</article>
+<article class="vessel" data-key="super" data-search="superyacht large yacht luxury multideck super motor">
+<div class="photo"><img src="assets/super.webp" alt="Multi-deck luxury superyacht on the ocean in golden evening light" width="960" height="640" loading="lazy"></div><div class="vessel-info"><p class="vessel-type">Expansive living at sea</p><h3>Superyachts</h3><p>Grand-scale vessel concepts with distinctive onboard spaces.</p><button type="button" class="detail" data-detail="super">Explore category <span aria-hidden="true">↗</span></button></div>
+</article>
+<article class="vessel" data-key="recreation" data-search="recreational boat day boat motor coastal leisure open cockpit">
+<div class="photo"><img src="assets/recreation.webp" alt="Contemporary white and navy recreational day boat in a coastal inlet" width="960" height="640" loading="lazy"></div><div class="vessel-info"><p class="vessel-type">Coastal leisure</p><h3>Recreational boats</h3><p>Versatile boat layouts for enjoyable days on the water.</p><button type="button" class="detail" data-detail="recreation">Explore category <span aria-hidden="true">↗</span></button></div>
+</article>
+</div>
+<div class="empty" id="empty" hidden><h3>No vessels match your search.</h3><p>Try another search or explore the full collection.</p><button class="button navy" id="reset" type="button">View all vessels</button></div>
+<p class="note">Images illustrate vessel categories and are not listings of confirmed yachts for sale. Availability and individual specifications have not been established.</p>
+</section>
+<section id="planner" class="planner">
+<div class="wrap planner-grid">
+<div class="planner-copy"><p class="eyebrow">VESSEL PLANNER</p><h2>Imagine your <em>next voyage.</em></h2><p>Build a simple brief for the yacht you want to explore. Choose your preferred vessel type, intended use and key priorities.</p><p class="planner-note">This planning tool runs locally in your browser. It does not send inquiries, book a vessel or generate a quotation.</p></div>
+<form id="brief-form" class="brief-form"><div class="form-grid"><label>Vessel category<select id="vessel-select" required><option value="">Select a category</option><option value="motor">Luxury motor yacht</option><option value="sailing">Sailing yacht</option><option value="sport">Sport yacht</option><option value="catamaran">Catamaran</option><option value="super">Superyacht</option><option value="recreation">Recreational boat</option></select></label><label>Intended use<select id="use-select" required><option value="">Select intended use</option><option>Day trips</option><option>Coastal cruising</option><option>Longer voyages</option><option>Onboard living</option><option>Still exploring</option></select></label></div><fieldset><legend>What matters most?</legend><div class="priority-options"><label><input name="priority" type="checkbox" value="Comfort and living space"> Comfort</label><label><input name="priority" type="checkbox" value="Sailing experience"> Sailing</label><label><input name="priority" type="checkbox" value="Outdoor deck space"> Deck space</label><label><input name="priority" type="checkbox" value="Recreational activities"> Leisure</label></div></fieldset><button type="submit" class="button gold">Create vessel brief <span aria-hidden="true">↗</span></button><div id="brief-result" class="brief-result" hidden><h3>Your vessel brief</h3><p id="brief-text" aria-live="polite"></p><button type="button" id="copy-brief" class="copy-brief">Copy brief</button><p id="brief-status" aria-live="polite"></p></div></form>
+</div></section>
+<section id="about" class="wrap about"><p class="eyebrow">ABOUT BOLIGNET</p><h2>Elegance on <em>the water.</em></h2><p>Bolignet is a developing yacht sales and marine lifestyle brand concept focused on luxury vessels, recreational boating, contemporary design and comfort. This digital experience presents yacht categories and inspiration for life at sea.</p><a class="text-link" href="#fleet">Return to the collection <span aria-hidden="true">↗</span></a></section>
+</main>
+<footer><div class="wrap footer-main"><a class="brand" href="./"><span class="brand-symbol" aria-hidden="true"></span><span>BOLIGNET<small>YACHTS &amp; MARINE LIFESTYLE</small></span></a><nav aria-label="Footer"><a href="#fleet">Yachts</a><a href="#planner">Vessel planner</a><a href="#about">About</a></nav></div><div class="wrap footer-bottom"><span>© <span id="year">2026</span> Bolignet.</span><span>Concept showcase · Online sales are not available.</span></div></footer>
+<dialog id="dialog" aria-labelledby="dialog-title"><button type="button" class="close" aria-label="Close vessel details">×</button><img id="dialog-image" src="assets/motor.webp" width="960" height="640" alt=""><div class="dialog-copy"><h2 id="dialog-title"></h2><p id="dialog-description"></p><ul id="dialog-list"></ul><p class="note">General category information. Actual vessel specifications vary.</p><button type="button" id="plan-this" class="button navy">Plan this category <span aria-hidden="true">↗</span></button></div></dialog>
+</body></html>
